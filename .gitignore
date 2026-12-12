@@ -1,0 +1,13 @@
+# Thumbnail cache files (the library keeps them in ~/.cache/mpv/library)
+*.bgra
+*.tmp
+
+# Subtitle files that subsync saves next to a video
+*.synced.srt
+
+# Editor and OS files
+.DS_Store
+*.swp
+*~
+.vscode/
+.idea/
